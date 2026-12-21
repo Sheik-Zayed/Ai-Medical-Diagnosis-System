@@ -1,0 +1,16 @@
+# Bug #6 Fix: Added version pinning to prevent silent breakage from upstream updates
+# Bug #11 Fix: Separated core runtime deps from optional/future-use packages
+
+# --- Core runtime dependencies ---
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.2,<2.0
+streamlit>=1.30,<2.0
+
+# --- Planned for V2 (explainability & visualisation) ---
+# These are listed here so `pip install -r requirements.txt` installs everything
+# needed for future features already designed in V2.
+matplotlib>=3.6
+seaborn>=0.12
+shap>=0.42
+plotly>=5.10

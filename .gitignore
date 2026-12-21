@@ -1,0 +1,34 @@
+# Bug #9 Fix: Added .gitignore to prevent committing junk/large files to version control
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Model pickle files (large binaries — use Git LFS if you need to track them)
+models/*.pkl
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+
+# IDE / editor configs
+.vscode/
+.idea/
+*.code-workspace
+
+# Environment variables / secrets
+.env
+*.env
+
+# Streamlit cache
+.streamlit/
